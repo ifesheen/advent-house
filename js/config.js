@@ -1,8 +1,8 @@
 // همه‌ی متن‌ها و اسم‌ها از اینجا عوض می‌شود.
 // عکس هر در: فایل را با شماره‌ی همان در در پوشه‌ی photos بگذارید (مثلا photos/12.jpg).
 window.CONFIG = {
-  to: "Emma",
-  from: "Liam",
+  to: "friends",
+  from: "Feshi",
   // درها: ۱۲ تا ۲۴ دسامبر. چهارتا صحنه‌ی ویژه دارند:
   special: { 14: "sweets", 17: "flowers", 20: "pancake", 24: "fireworks" },
   // نوشته‌ی کارت عکس هر روز
@@ -16,5 +16,5 @@ window.CONFIG = {
   pancakeLetter: "Made with a little batter and a lot of love.",
   flowerNotes: ["Pink, because you blush.","Orange, because you're my sunshine.","Purple, because you're rare."],
   fireworkWords: ["YOU","ARE","THE","MOONLIGHT"],
-  fireworkLines: ["every light tonight is for you","I would choose you again","stay a little longer","Merry Christmas, Emma"]
+  fireworkLines: ["every light tonight is for you","I would choose you again","stay a little longer","Merry Christmas, friends"]
 };

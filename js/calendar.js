@@ -134,7 +134,7 @@ const Calendar = (() => {
     <circle cx="800" cy="196" r="33" fill="none" stroke="#321a28" stroke-width="3" stroke-dasharray="5 4"/>
     <g transform="translate(800 163) scale(1.1)">${icon.bow}</g>${puff(772, 120, 20)}${puff(828, 120, 20)}${puff(800, 108, 26)}<g transform="translate(800 110) scale(1.5)">${icon.bow}</g>
     <rect x="740" y="244" width="120" height="25" rx="12" fill="#fff1f8" stroke="#f882b3" stroke-width="2"/>
-    <text x="800" y="261" text-anchor="middle" font-family="Caveat,cursive" font-size="17" font-weight="700" fill="#8b1a4f">${CONFIG.to}'s house</text>
+    <text x="800" y="261" text-anchor="middle" font-family="Caveat,cursive" font-size="17" font-weight="700" fill="#8b1a4f">${CONFIG.from}'s house</text>
     ${[[664,270,15],[684,250,12],[690,222,16],[716,200,14],[726,166,15],[744,138,13],[856,138,13],[874,166,15],[884,200,14],[910,222,16],[916,250,12],[936,270,15]].map(p => puff(...p)).join("")}
     <rect x="586" y="288" width="428" height="15" rx="4" fill="#fff1f8"/>
     <g fill="#fff1f8">${Array.from({ length: 26 }, (_, i) => `<path d="M${590 + i * 16} 301l5 ${7 + (i * 5) % 11} 5-${7 + (i * 5) % 11}Z"/>`).join("")}</g>`;
